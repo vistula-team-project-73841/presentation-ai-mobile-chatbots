@@ -26,9 +26,9 @@
 
 ## Links
 
-- [GitHub Repository](https://github.com/vistula-team-project-74149/presentation-ai-mobile-chatbots)
+- [GitHub Repository](https://github.com/vistula-team-project-73841/presentation-ai-mobile-chatbots)
 - [YouTube Recording](https://youtu.be/FQe2sWyTcis)
-- [PowerPoint Presentation](https://github.com/vistula-team-project-74149/presentation-ai-mobile-chatbots/blob/main/presentation.pptx)
+- [PowerPoint Presentation](https://github.com/vistula-team-project-73841/presentation-ai-mobile-chatbots/blob/main/presentation.pptx)
 
 ## Presentation Overview
 
