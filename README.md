@@ -115,6 +115,51 @@ AI tools were used to assist with presentation preparation, speaker notes and na
 - [Python and LLM Integration Documentation](doc/python-llm-integration.md)
 - [Merged Pull Request #1](https://github.com/vistula-team-project-74149/presentation-ai-mobile-chatbots/pull/1)
 
+## Video Timestamps
+
+### Part 1 – Saliha Zeynep Cire (74149)
+
+- 00:00 – Introduction
+- 01:07 – Why Build a Mobile Chatbot?
+- 02:11 – Learning Objectives
+- 03:21 – Mobile Development Fundamentals
+- 04:29 – Native Android Development
+- 05:43 – Native iOS Development
+- 06:54 – Cross-Platform Development
+- 08:06 – Flutter
+- 09:09 – React Native
+- 10:16 – Flutter vs React Native
+- 11:27 – Native vs Cross-Platform
+- 12:36 – Mobile Application Architecture
+- 13:44 – REST and JSON
+- 14:55 – Flutter HTTP Client
+- 16:05 – Emulators and Simulators
+- 17:20 – Builds, Signing and Release Artifacts
+- 18:33 – Mobile Testing and Store Publication
+
+### Part 2 – Eyup Yahya Suzen (73841)
+
+- 19:45 – From Mobile UI to Artificial Intelligence
+- 20:54 – Large Language Models
+- 22:03 – How LLM Inference Works
+- 23:14 – Python for Backend Development
+- 24:24 – FastAPI, Flask and Django
+- 25:39 – HTTP and Model Clients
+- 26:51 – Prompt Construction
+- 28:03 – Request and Response Models
+- 29:14 – Validation and Error Handling
+- 30:23 – Synchronous and Asynchronous Requests
+- 31:39 – Environment Configuration and Security
+- 32:54 – Testing AI-Powered Applications
+- 34:08 – Proposed Chatbot Architecture
+- 35:22 – End-to-End Request Walkthrough
+- 36:27 – Backend Endpoint: Illustrative Code
+- 37:36 – Common Mistakes and Design Tradeoffs
+- 38:53 – Conclusion and Review Questions
+- 40:06 – References and Further Reading
+
+**Total duration: 41:18**  
+
 ## Academic Information
 
 Prepared for the Team Project – IT technical presentation assignment at Vistula University.
