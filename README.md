@@ -107,6 +107,14 @@ A runnable application is not included because it is not required for the Basic 
 
 AI tools were used to assist with presentation preparation, speaker notes and narration.
 
+## Contribution History
+
+- Saliha Zeynep Cire (74149): Repository setup, PowerPoint upload, README documentation, pull request review and merge.
+- Eyup Yahya Suzen (73841): Supplementary Python and LLM integration documentation and pull request submission.
+
+- [Python and LLM Integration Documentation](doc/python-llm-integration.md)
+- [Merged Pull Request #1](https://github.com/vistula-team-project-74149/presentation-ai-mobile-chatbots/pull/1)
+
 ## Academic Information
 
 Prepared for the Team Project – IT technical presentation assignment at Vistula University.
